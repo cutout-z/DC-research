@@ -1,0 +1,1485 @@
+<input type="hidden" name="sort" value="tier" form="t-cs_register-form">
+<input type="hidden" name="direction" value="asc" form="t-cs_register-form"><div class="scroll-cue" data-scroll-cue>
+<div class="max-h-[640px] overflow-auto" data-scroll-x tabindex="0" role="region" aria-label="Full Multi-Unit Arrangement Register, scrollable"><table class="w-full  border-collapse dt-stack dt-stack-labels dt-stack-label-long">
+  
+  <thead><tr>
+    
+    
+    
+    <th class="th left-0 z-[12]    pl-5 "
+        aria-sort="ascending">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink text-ink text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "tier", "direction": "desc", "page": "1"}'>
+        Tier<span class="w-2 text-[10px] ">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "entity", "direction": "asc", "page": "1"}'>
+        Entity<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "role", "direction": "asc", "page": "1"}'>
+        Role<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "counterparty", "direction": "asc", "page": "1"}'>
+        Counterparty<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "arrangement", "direction": "asc", "page": "1"}'>
+        Type<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th    text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "usd", "direction": "asc", "page": "1"}'>
+        Spend ($B)<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th    text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "gw", "direction": "asc", "page": "1"}'>
+        Power (GW)<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "power_basis", "direction": "asc", "page": "1"}'>
+        Power basis<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th    text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "accelerators", "direction": "asc", "page": "1"}'>
+        GPUs<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "chip_family", "direction": "asc", "page": "1"}'>
+        Silicon<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "status", "direction": "asc", "page": "1"}'>
+        Status<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "window", "direction": "asc", "page": "1"}'>
+        Window<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "as_of", "direction": "asc", "page": "1"}'>
+        As-of<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "overlaps", "direction": "asc", "page": "1"}'>
+        Overlap / boundary<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "source", "direction": "asc", "page": "1"}'>
+        Source<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th      pr-5"
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register"
+              hx-vals='{"sort": "notes", "direction": "asc", "page": "1"}'>
+        Notes<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+  </tr></thead>
+
+  
+
+  
+  <tbody>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Broadcom (and financing SPVs)</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Equipment lease</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$161.2B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Google TPU (Broadcom racks)</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-10-31</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Inside Anthropic $900.9B aggregate commitments ($1.95B commenced by 2026-09-30; remainder inside $451.2B leases not yet commenced)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Anthropic Form 424B4 Prospectus pp.174, 178-180 (SEC 0001628280-26-074944)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Five-year master infrastructure equipment finance leases excluding interest (a portion began coming online in 2026; October 2026 SPV assignment disclosed); rent payable quarterly once ready for service; Broadcom provides up to $42B convertible-note rent financing facility (424B4 p.174).</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Broadcom / Google</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Silicon framework</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">3.50 GW</td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Silicon target</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Google TPU (next-gen)</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Conditional / terminable</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2027+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-04-06</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">TPU capacity accessed via Broadcom leases &amp; Google procurement (silicon framework; never added to site GW)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Broadcom Form 8-K Item 8.01 (2026-04-06, SEC 0001193125-26-144028)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Strategic collaboration expansion under which Anthropic, beginning in 2027, will access through Broadcom ~3.5 GW of next-gen TPU-based AI compute capacity; 8-K states consumption is dependent on Anthropic&#39;s continued commercial success.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Alphabet (Google Cloud)</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$121.3B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Google TPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026–2033</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-10-31</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Inside Anthropic $900.9B aggregate commitments; supply side sits in Alphabet DC/power buildout</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Anthropic Form 424B4 Prospectus p.179 (SEC 0001628280-26-074944)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Non-cancelable CSP hosting commitment entered Mar 2026 and amended May-Oct 2026 (Apr 2026 to Jul 2033) regardless of actual usage with true-up.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Alphabet / Broadcom</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Silicon framework</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$125.0B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Google TPU (next-gen)</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Unfixed (floor)</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2028–2031</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Excluded from Anthropic $900.9B fixed aggregate; part of $150B-$175B unfixed total</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Anthropic Form 424B4 Prospectus p.179 (SEC 0001628280-26-074944; company estimate)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Additional TPU procurement without a fixed dollar commitment (company estimate $125B-$150B; floor $125.0B recorded); delivery 2028-2031 via CSP hosting or financed lease/purchase.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">xAI / SpaceXAI</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$120.5B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">325,000</td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Conditional / terminable</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026–2029</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-10-31</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Supply side sits in xai-colossus-memphis (owner_builder row kept separate from tenant totals); inside Anthropic $900.9B aggregate</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Anthropic Form 424B4 Prospectus p.179 (SEC 0001628280-26-074944); SpaceX S-1/A (SEC 0001628280-26-040364)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Expanded May-Oct 2026 agreements up to $120.5B (~$3.1B/mo at full ramp expected Dec 2026); ~325,000 NVIDIA GPUs reflects the disclosed May 2026 initial tranche across Colossus I/II (expanded GPU count undisclosed); terminable on 90 days&#39; notice after Jan/Mar 2027.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Amazon (AWS)</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$110.0B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">5.00 GW</td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Campus target</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">AWS Trainium / Graviton</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026–2036</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Inside Anthropic $900.9B aggregate; supply side sits in Amazon DC/power buildout</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Anthropic Form 424B4 Prospectus p.179 (SEC 0001628280-26-074944); Anthropic/AWS release (2026-04-20)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Non-cancelable 10-year commitment (May 2026 to Apr 2036) regardless of actual usage with true-up; Apr 2026 announcement detailed up to 5 GW capacity envelope anchored on Trainium2/Trainium3 (incl. Project Rainier).</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Fluidstack</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">DC lease portfolio</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$50.0B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Multi-chip / DC</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Conditional / terminable</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025-11-12</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Supplier side is fluidstack-anthropic-build (do not sum across tiers); amount not separately stated in 424B4</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Anthropic press release (2025-11-12)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Announced $50B US custom data-centre build partnership led by Fluidstack (initial sites in Texas and New York); classified conditional/announced as 424B4 references a Fluidstack colocation agreement without a stated dollar commitment.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Microsoft (Azure)</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$47.2B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026–2033</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-11-18</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Inside Anthropic $900.9B aggregate; supply side sits in Microsoft DC/power buildout</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Anthropic Form 424B4 Prospectus p.178 (SEC 0001628280-26-074944)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Non-cancelable commitment (entered Nov 2025, amended Feb-Nov 2026) of at least $47.2B and up to $49.2B between Nov 2026 and Jun 2033 regardless of usage.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Nscale</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$44.6B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Conditional / terminable</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026–2033</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Supplier side is nscale-anthropic-supply (do not sum across tiers); inside Anthropic $900.9B aggregate</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Anthropic Form 424B4 Prospectus p.179 (SEC 0001628280-26-074944)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Aug 2026 GPU services agreements up to ~$44.6B through 2033; fees accrue on capacity delivery; subject to Nscale securing qualifying financing for GPUs and data centres.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Lambda</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$41.3B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Conditional / terminable</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026–2034</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Supplier side is lambda-anthropic-supply (do not sum across tiers); inside Anthropic $900.9B aggregate</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Anthropic Form 424B4 Prospectus p.179 (SEC 0001628280-26-074944)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">May/Jun/Aug 2026 NVIDIA GPU agreements through 2034; the $34.9B Aug 2026 tranche is currently terminable by either party after Lambda missed a facility-lease deadline (neither party has terminated).</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">AMD</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Silicon framework</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$20.0B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">AMD Instinct / Helios</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Unfixed (floor)</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2027+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Excluded from Anthropic $900.9B fixed aggregate; part of $150B-$175B unfixed total</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Anthropic Form 424B4 Prospectus p.179 (SEC 0001628280-26-074944; company estimate)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Jul 2026 Hardware Supply Agreement for initial CY2027 tranche of AMD Helios rack-scale systems without a fixed dollar figure; Anthropic estimates aggregate spend will exceed $20.0B (floor recorded), with option for up to ~2x.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">OpenAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Oracle (Stargate)</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$300.0B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">4.50 GW</td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Campus target</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2027+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025-09-10</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Supply side sits in orcl-lnc-q2-fy27 and Oracle $638B RPO (do not sum across tiers)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">WSJ / Reuters (2025-09-10); OpenAI Stargate announcements</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Signed ~5-year cloud compute agreement (~$300B, starting 2027 per WSJ) covering up to 4.5 GW of Stargate data-centre capacity across Abilene TX and partner US campuses.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">OpenAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Microsoft (Azure)</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$250.0B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">—</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025-10-28</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Supply side sits in Microsoft DC/power buildout (do not sum across tiers)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Microsoft Official Blog (2025-10-28)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Incremental $250B Azure compute commitment announced alongside OpenAI&#39;s Oct 2025 recapitalisation (term/window undisclosed).</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">OpenAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Amazon (AWS)</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$138.0B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Multi-chip / DC</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025–2034</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-02-27</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Supply side sits in Amazon DC/power buildout (do not sum across tiers)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">OpenAI / Amazon partnership release and CNBC (2026-02-27)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Initial $38B 7-year AWS agreement (Nov 2025) expanded by $100B over 8 years in Feb 2026 alongside Amazon&#39;s $50B investment.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">OpenAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">CoreWeave</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$22.4B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025–2031</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025-09-25</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Supply side sits in CoreWeave leased/active power (do not sum across tiers)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">CoreWeave Form 8-K Item 1.01 (2025-09-25, SEC 0001193125-25-216497); CoreWeave press release (2025-09-25)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Cumulative OpenAI compute contracts with CoreWeave across Mar, May and Sep 2025 expansions (Sep 23, 2025 $6.5B order runs through May 31, 2031 per 8-K).</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">OpenAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Owner / builder</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Georgia Power / Effingham County</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Own-build campus</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$20.0B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">3.20 GW</td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Campus target</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Multi-chip / DC</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2028–2032</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-07-22</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Own-build campus (owner_builder row kept separate from tenant cloud commitments)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Wall Street Journal (2026-07-22)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Project Camellia near Savannah GA: $20B own-build campus with 3.2 GW power phases across 2028-2032, signed with Effingham County development authority.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">OpenAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Silicon framework</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">10.0 GW</td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Silicon target</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA Vera Rubin / GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Conditional / terminable</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025-09-22</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Hardware framework overlaps with cloud/Stargate site power; never added to site GW</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">NVIDIA and OpenAI press release (2025-09-22)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Letter of intent for 10 GW of NVIDIA AI systems starting H2 2026 on Vera Rubin platform; dollar value not fixed.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">OpenAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Broadcom</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Silicon framework</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">10.0 GW</td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Silicon target</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">OpenAI Custom ASIC</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Conditional / terminable</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026–2029</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025-10-13</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Hardware framework overlaps with site/cloud capacity; never added to site GW</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Broadcom and OpenAI press release (2025-10-13)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Multi-year collaboration to deploy 10 GW of OpenAI-designed custom AI accelerators and Ethernet networking starting H2 2026.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">OpenAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">AMD</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Silicon framework</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">6.00 GW</td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Silicon target</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">AMD Instinct GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Conditional / terminable</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025-10-06</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Hardware framework overlaps with site/cloud capacity; never added to site GW</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">AMD and OpenAI press release (2025-10-06)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Multi-year agreement for 6 GW of AMD Instinct GPUs (initial 1 GW slated for H2 2026), linked to commercial warrants.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">xAI / SpaceXAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Owner / builder</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Self-build / NVIDIA SPV</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Own-build campus</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$20.0B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">1.00 GW</td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Campus target</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA H100/H200/GB200/GB300</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Live</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2024+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-06-03</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Owner_builder side of Colossus; portions leased onward in ant-spacexai-gpu (kept separate from tenant totals)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">SpaceX S-1/A (SEC 0001628280-26-040364); Bloomberg (2025-10-07)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Colossus I &amp; II Memphis superclusters backed by $20B NVIDIA-anchored GPU SPV (~5y lease-to-own); &gt;1 GW power scale; GPU count for Anthropic May 2026 lease (~325k GPUs) is recorded on ant-spacexai-gpu only.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Mistral</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Owner / builder</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">EcoDataCenter Sweden</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Own-build campus</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$1.4B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2027+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-02-11</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Own-build European campus (owner_builder row)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Reuters (2026-02-11)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">EUR 1.2B (~$1.43B) own data-centre investment with EcoDataCenter in Borlange, Sweden, scheduled to open in 2027.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Frontier labs</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Mistral</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Owner / builder</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">7-bank consortium (Bpifrance) / NVIDIA</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Equipment lease</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$0.8B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">0.04 GW</td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">IT load</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">13,800</td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA GB300</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-03-30</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Own European cluster (owner_builder row)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Reuters and CNBC (2026-03-30)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">44 MW Paris data centre financed with $830M debt from 7-bank consortium to purchase 13,800 NVIDIA GB300 GPUs.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Hyperscalers</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Microsoft</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Various DC lessors</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">DC lease portfolio</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$364.6B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Multi-chip / DC</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2027+</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Matches leases_not_commenced.csv; may include neocloud leases (msft-nebius-gpu kept separate)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Microsoft Q1 FY2027 Form 10-Q (SEC 0001193125-26-436133)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">Undiscounted future lease payments for leases signed and not yet commenced as of 30 Sep 2026 (primarily data centres, commencing FY27-FY34, terms 1-20y); some subject to contractual conditions.</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Hyperscalers</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Microsoft</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Owner / builder</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Various utilities (400+ PPAs incl. Brookfield &amp; Constellation)</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Power / grid portfolio</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">40.8 GW</td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">PPA / clean portfolio</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Multi-chip / DC</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">—</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-02-18</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Matches Contracted Microsoft rows in dc_power_sourcing.csv (excludes 50 MW speculative Helion fusion PPA)</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Microsoft Blog (2026-02-18); Constellation Energy TMI release (2024-09-20)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">40.0 GW contracted renewable PPAs across 26 countries (19 GW online; remainder energising through ~2031, incl. 10.5 GW Brookfield) plus 835 MW Three Mile Island Unit 1 nuclear restart PPA (20y, online 2027 through ~2047).</div></td>
+    
+  </tr>
+    <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Tier" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Hyperscalers</td>
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Microsoft</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Tenant / customer</td>
+    
+    
+    <td data-label="Counterparty" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Nebius</td>
+    
+    
+    <td data-label="Type" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Cloud compute</td>
+    
+    
+    <td data-label="Spend ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink">$17.4B</td>
+    
+    
+    <td data-label="Power (GW)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Power basis" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">—</td>
+    
+    
+    <td data-label="GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">NVIDIA GPU</td>
+    
+    
+    <td data-label="Status" data-kind="text" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap text-ink">Contracted</td>
+    
+    
+    <td data-label="Window" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025–2031</td>
+    
+    
+    <td data-label="As-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025-09-08</td>
+    
+    
+    <td data-label="Overlap / boundary" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Supply side sits in nbis-lnc-q3-2026; kept separate from msft-lnc-q3-2026 to avoid within-tier overlap</div></td>
+    
+    
+    <td data-label="Source" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]   leading-relaxed text-muted"><div class="dt-long w-[400px]">Nebius Form 6-K (2025-09-08, SEC 0001104659-25-088312)</div></td>
+    
+    
+    <td data-label="Notes" data-kind="long" class="border-b border-line-soft px-3 align-top py-2.5 text-[13px]  pr-5 leading-relaxed text-muted"><div class="dt-long w-[400px]">5-year GPU infrastructure agreement in Vineland NJ (~$17.4B through 2031; option to expand to ~$19.4B), deployed in tranches during 2025-2026.</div></td>
+    
+  </tr>
+    
+  </tbody>
+  
+</table>
+</div>
+</div>
+
+<div class="flex flex-wrap items-center justify-between gap-2 border-t border-line px-5 py-2.5 text-[12px] text-faint">
+  <span class="num">47 arrangements · page 1 of 2<span data-scroll-hint hidden> · <span class="text-muted">scroll sideways for more columns →</span></span></span>
+  
+  <div class="flex items-center gap-1">
+    <button type="button" class="btn btn-icon h-7 w-7 disabled:opacity-40" aria-label="Previous page" disabled
+            hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register" hx-vals='{"page": "0"}'>
+      <span class="rotate-180"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/>
+</svg></span></button>
+    <button type="button" class="btn btn-icon h-7 w-7 disabled:opacity-40" aria-label="Next page" 
+            hx-get="/partials/t/cs_register" hx-include="#t-cs_register-form" hx-target="#t-cs_register" hx-vals='{"page": "2"}'>
+      <svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/>
+</svg></button>
+  </div>
+  
+</div>
