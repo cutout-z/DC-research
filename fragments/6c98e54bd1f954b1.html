@@ -1,0 +1,917 @@
+<input type="hidden" name="sort" value="grid_gw" form="t-cs_entities-form">
+<input type="hidden" name="direction" value="asc" form="t-cs_entities-form"><div class="scroll-cue" data-scroll-cue>
+<div class="max-h-[640px] overflow-auto" data-scroll-x tabindex="0" role="region" aria-label="Entity Summary by Tier, scrollable"><table class="w-full  border-collapse   " data-phone-scroll="Multi-unit entity summary (dollars, power bases and chip counts side by side)">
+  
+  <thead><tr>
+    
+    
+    
+    <th class="th left-0 z-[12]  !h-auto whitespace-normal py-2 align-bottom leading-tight  pl-5 "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "entity", "direction": "asc", "page": "1"}'>
+        Entity<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight   "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "roles", "direction": "asc", "page": "1"}'>
+        Role<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "primary_usd", "direction": "asc", "page": "1"}'>
+        Primary contracted ($B)<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "secondary_usd", "direction": "asc", "page": "1"}'>
+        Hyperscaler–neocloud ($B)<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "conditional_usd", "direction": "asc", "page": "1"}'>
+        Conditional ($B)<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "unfixed_usd", "direction": "asc", "page": "1"}'>
+        Unfixed floor ($B)<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "owner_usd", "direction": "asc", "page": "1"}'>
+        Own-build / supply ($B)<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "ppa_gw", "direction": "asc", "page": "1"}'>
+        PPA power<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="ascending">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink text-ink text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "grid_gw", "direction": "desc", "page": "1"}'>
+        Grid / campus<span class="w-2 text-[10px] ">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "it_gw", "direction": "asc", "page": "1"}'>
+        IT load<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "cond_gw", "direction": "asc", "page": "1"}'>
+        Cond. / planned GW<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "silicon_gw", "direction": "asc", "page": "1"}'>
+        Silicon LOI<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "accelerators", "direction": "asc", "page": "1"}'>
+        Disclosed GPUs<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight text-right  "
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-right"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "deals", "direction": "asc", "page": "1"}'>
+        Deals<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+    
+    
+    <th class="th   !h-auto whitespace-normal py-2 align-bottom leading-tight   pr-5"
+        aria-sort="none">
+      <button type="button" class="inline-flex items-center gap-1 hover:text-ink  text-left"
+              hx-get="/partials/t/cs_entities" hx-include="#t-cs_entities-form" hx-target="#t-cs_entities"
+              hx-vals='{"sort": "as_of", "direction": "asc", "page": "1"}'>
+        Latest as-of<span class="w-2 text-[10px] opacity-0">↑</span>
+      </button>
+    </th>
+    
+  </tr></thead>
+
+  
+
+  
+    
+    <tbody>
+      <tr><th colspan="15" scope="rowgroup"
+              class="sticky top-[35px] z-[5] border-b border-line bg-surface-2 px-5 py-2 text-left text-[12px] font-medium text-muted">
+        <span class="text-ink">Frontier labs</span><span class="ml-2 text-faint num">4</span>
+      </th></tr>
+      <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">xAI / SpaceXAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner / builder</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$20.0B</td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">1.00 GW</td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">1</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-06-03</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Anthropic</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Tenant</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$439.7B</td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$256.4B</td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$145.0B</td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">5.00 GW</td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">3.50 GW</td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">325,000</td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">11</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-11-18</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">OpenAI</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner + Tenant</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$710.4B</td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$20.0B</td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">7.70 GW</td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">26.0 GW</td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">8</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-07-22</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Mistral</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner / builder</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$2.3B</td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="IT load" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">0.04 GW</td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">13,800</td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">2</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-03-30</td>
+    
+  </tr>
+    </tbody>
+    
+    <tbody>
+      <tr><th colspan="15" scope="rowgroup"
+              class="sticky top-[35px] z-[5] border-b border-line bg-surface-2 px-5 py-2 text-left text-[12px] font-medium text-muted">
+        <span class="text-ink">Neoclouds</span><span class="ml-2 text-faint num">6</span>
+      </th></tr>
+      <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">CoreWeave</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner + Tenant</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$47.4B</td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">4.60 GW</td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">2</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">IREN</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner / builder</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">5.00 GW</td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">1</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Nebius</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Tenant</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$13.9B</td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">1</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Fluidstack</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner + Tenant</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$7.0B</td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$50.0B</td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="IT load" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">0.24 GW</td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">2</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2025-12-17</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Nscale</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner / builder</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$44.6B</td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">1</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Lambda</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner / builder</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$41.3B</td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">1</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+  </tr>
+    </tbody>
+    
+    <tbody>
+      <tr><th colspan="15" scope="rowgroup"
+              class="sticky top-[35px] z-[5] border-b border-line bg-surface-2 px-5 py-2 text-left text-[12px] font-medium text-muted">
+        <span class="text-ink">Hyperscalers</span><span class="ml-2 text-faint num">5</span>
+      </th></tr>
+      <tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Microsoft</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner + Tenant</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$364.6B</td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$27.1B</td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="PPA power" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">40.8 GW</td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="IT load" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">0.20 GW</td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">4</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Meta</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner + Tenant</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$355.7B</td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$47.2B</td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$15.0B</td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="PPA power" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">15.9 GW</td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">4.00 GW</td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">6</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Oracle</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner + Tenant</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$263.0B</td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="PPA power" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">1.00 GW</td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">2</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-11-30</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Amazon</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner + Tenant</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$164.9B</td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="PPA power" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">36.9 GW</td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">0.62 GW</td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">3</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+  </tr><tr data-row class="transition-colors hover:bg-surface-2">
+    
+    
+    <td data-label="Entity" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px] pl-5  whitespace-nowrap sticky left-0 z-[1] bg-surface shadow-[1px_0_0_var(--line-soft)] text-ink">Alphabet</td>
+    
+    
+    <td data-label="Role" data-kind="text" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap text-ink">Owner + Tenant</td>
+    
+    
+    <td data-label="Primary contracted ($B)" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">$130.5B</td>
+    
+    
+    <td data-label="Hyperscaler–neocloud ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Conditional ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Unfixed floor ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Own-build / supply ($B)" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="PPA power" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">22.6 GW</td>
+    
+    
+    <td data-label="Grid / campus" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="IT load" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Cond. / planned GW" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Silicon LOI" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Disclosed GPUs" data-kind="num" data-empty class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink"><span class="text-faint">—</span></td>
+    
+    
+    <td data-label="Deals" data-kind="num" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]   whitespace-nowrap num text-right text-ink">2</td>
+    
+    
+    <td data-label="Latest as-of" data-kind="mono" class="border-b border-line-soft px-3 align-top py-1.5 text-[12px]  pr-5 whitespace-nowrap font-mono text-[12px] font-medium text-ink">2026-09-30</td>
+    
+  </tr>
+    </tbody>
+    
+  
+</table>
+</div>
+</div>
+
+<div class="flex flex-wrap items-center justify-between gap-2 border-t border-line px-5 py-2.5 text-[12px] text-faint">
+  <span class="num">15 entities<span data-scroll-hint hidden> · <span class="text-muted">scroll sideways for more columns →</span></span></span>
+  
+  <span>Sorted by grid / campus, A→Z</span>
+  
+</div>
